@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  line-height: 50px;    
+}
+body {
+  background-color: #f1f5f9;
+}
+#title {
+  background-color: #0ea5e9;
+  height: 150px;
+  text-align: center;
+  color: white;
+  padding: 30px;
+  border-radius: 20px;
+  position: relative;
+  top: -20px;
+}
+#nav-bar {
+  color: #0284c7;
+  background-color: #e0f2fe;
+  text-align: center;
+  margin: auto;
+  margin-top: 10px;
+  width: 95%;
+  border-radius: 20px;
+}
+#nav-bar a {
+  margin-right: 10px;
+  font-size: larger;
+  color: #0284c7;
+  text-decoration: none;
+  padding: 8px;
+  border-radius: 5px;
+}
+#nav-bar a:hover {
+  background-color: #0284c7;
+  color: white;
+}
+#intro {
+  background-color: #ffffff;
+  text-align: left;
+  height: 150px;
+  margin: auto;
+  margin-top: 30px;
+  width: 95%;
+  padding: 20px;
+  border-radius: 10px;
+}
+#camket {
+  background-color: #ECFEFF;
+  text-align: left;
+  height: 250px;
+  margin: auto;
+  margin-top: 30px;
+  width: 95%;
+  padding: 20px;
+  border-radius: 10px;
+  border-left: 5px solid #0284c7;
+}
+#camket ul{
+    list-style: none;
+}
+footer{
+    margin-top: 100px;
+    height:150px;
+    background-color: #0F172A;
+    color: #ffffff;
+    text-align: center;
+    padding-top:20px;
+    border-radius: 20px;
+    position: relative;
+
+}
